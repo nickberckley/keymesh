@@ -247,7 +247,7 @@ class OBJECT_OT_keymesh_convert(bpy.types.Operator):
                 if self.convert_method == 'SIMPLE':
                     dup_obj = next((obj for obj, value in duplicates.items() if value == current_index), None)
                     if current_index != previous_index:
-                        self._workflow_keyframe(context, dup_obj, previous_obj, current_index, previous_index)
+                        self._workflow_keyframe(context, dup_obj, previous_obj)
 
                     previous_obj = dup_obj
                     previous_index = current_index
